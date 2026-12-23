@@ -1,21 +1,7 @@
 Hi, I'm Harshit 👋
 
-I'm Harshit Srivastava, a full-stack developer passionate about building modern web applications and AI-powered products that solve real-world problems.
-
-Most of my time is spent designing, developing, and refining projects—from responsive frontend experiences to scalable backend systems. I enjoy turning ideas into polished applications while continuously learning better architecture, clean code practices, and modern development workflows.
-
-Currently, I'm focused on building projects with the MERN stack and exploring how AI can enhance developer tools, learning platforms, and productivity applications.
-
-I believe the best way to learn is by building. Every project teaches me something new, whether it's writing cleaner APIs, improving UI/UX, integrating AI, or deploying production-ready applications.
-
- My current focus
-
-- Building full-stack MERN applications
-- Exploring AI integrations in web development
-- Writing clean, maintainable, and scalable code
-- Learning backend architecture and system design
-- Creating modern UI experiences with React and Tailwind CSS
-
-I'm always excited to collaborate, learn from other developers, and contribute to projects that create meaningful experiences for users.
-
-Outside of coding, you'll usually find me experimenting with new technologies, improving existing projects, or learning something that helps me become a better software engineer.
+Full-stack developer turning messy everyday workflows into clean, fast web apps. I care about readable code, straightforward UX, and learning by shipping.
+• Building now: IKTIS — a property and rent management PWA (React, Vite, Tailwind CSS, Node.js, Express, MySQL, Prisma ORM, Zod).
+• Also shipped: SkillFlow (MERN + Groq AI career guidance) and CurrentX (category-based news reader).
+• Current focus: TypeScript, backend architecture, relational and document databases, and practical AI integrations. [1] (https://www.linkedin.com/in/harshit-srivastava-a9a538315?utm_source=share_via&utm_content=profile&utm_medium=member_android), [2] (https://github.com/harsh-027)
+Open to collaborating on web products or talking React, Node.js, and applied AI—check out the pinned repos below or say hi on LinkedIn. [1] (https://www.linkedin.com/in/harshit-srivastava-a9a538315?utm_source=share_via&utm_content=profile&utm_medium=member_android), [2] (https://github.com/harsh-027)
