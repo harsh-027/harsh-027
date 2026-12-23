@@ -8,4 +8,4 @@ Full-stack developer turning messy everyday workflows into clean, fast web apps.
 - **Current focus:** TypeScript, backend architecture, SQL/NoSQL databases, and practical AI integrations
 
 Open to collaborating on web products or talking React, Node.js, and applied AI — check out the pinned repos below or say hi on [LinkedIn](https://www.linkedin.com/in/harshit-srivastava-a9a538315).
-Use code with caution.
+
